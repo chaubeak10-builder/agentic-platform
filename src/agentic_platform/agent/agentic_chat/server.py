@@ -12,7 +12,7 @@ from agentic_platform.core.models.api_models import AgenticRequest, AgenticRespo
 from agentic_platform.core.decorator.api_error_decorator import handle_exceptions
 from agentic_platform.agent.agentic_chat.controller import agentic_chat_controller
 
-# Configure logging
+# Configure logging test
 logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 logger.setLevel(logging.DEBUG)
